@@ -10523,3 +10523,14 @@ appbroda.com,1896, DIRECT
 tapboost.co.in,1896, DIRECT
 google.com, pub-3184487253168181, RESELLER, f08c47fec0942fa0
 google.com, pub-6161288140452981, RESELLER, f08c47fec0942fa0
+
+
+# Unity Ads direct account - 2026-12-19
+dauup.com, 34222, RESELLER, 4daba13e2b0dfd9
+google.com, pub-1682595508078257, RESELLER, f08c47fec0942fa0
+smartadserver.com, 4578, RESELLER, 060d053dcf45cbf3
+spinx.biz, 1373698903, RESELLER, 9f2711e9aaa9f992
+undertone.com, 4325, RESELLER
+unity.com, 120295200, DIRECT, 96cabb5fbdde37a7
+vidazoo.com, 6a3384a48eca8f6ddad62520, RESELLER, b6ada874b4d7d0b2
+ownerdomain=mohammed-muhis.github.io
